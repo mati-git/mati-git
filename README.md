@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-#Mati Gorzala
+# Mati Gorzala
 
 Leeds Beckett University Student | MEng Software Engineering 1st year 
 -------------------------------------
