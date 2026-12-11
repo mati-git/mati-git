@@ -1,22 +1,11 @@
 ## Hi there 👋
 
-
+#Mati Gorzala
 
 Leeds Beckett University Student | MEng Software Engineering 1st year 
 -------------------------------------
 
+Looking towards a career in DevOps.0
 
-<!--
-**mati-git/mati-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently working on video game mods that i will be uploading here soon
+- Learning Python, Lua, C, C# and YAML
